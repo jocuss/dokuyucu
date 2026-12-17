@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="description" content="DOKUYUCU — Kişisel Yaşam ve İş Yönetim Merkezi" />
+  <title>DOKUYUCU — Kişisel Yönetim Merkezi</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Ana Menü">
+      <div class="sidebar-brand">
+        <img src="./assets/icon.svg" alt="DOKUYUCU Logo" />
+        <div>
+          <div class="brand-title">DOKUYUCU</div>
+          <div class="brand-sub">Kişisel Yönetim Merkezi</div>
+        </div>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <div id="active-profile-box" class="flex items-center justify-between gap-2 mb-2" style="display:none;">
+          <span id="active-profile-name" class="font-bold text-sm" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></span>
+          <button id="switch-profile-btn" class="btn btn-secondary btn-sm" style="padding:4px 8px;font-size:0.74rem;" title="Çıkış / Profil Değiştir">Çıkış</button>
+        </div>
+        <div id="sync-status-badge">Yerel Depolama (Çevrimdışı Hazır)</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-btn" class="btn-icon mobile-menu-btn" aria-label="Menüyü Aç">☰</button>
+          <h1 id="page-title" class="topbar-title">Özet Panel</h1>
+        </div>
+        <div class="topbar-actions">
+          <button id="install-pwa-btn" class="btn btn-secondary btn-sm" style="display:none;">📲 Uygulamayı Kur</button>
+          <button id="theme-toggle-btn" class="btn-icon" title="Tema Değiştir" aria-label="Tema Değiştir">🌓</button>
+        </div>
+      </header>
+
+      <main id="app-content" class="content">
+        <div class="empty-state">Yükleniyor...</div>
+      </main>
+    </div>
+
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Hızlı Gezinme"></nav>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

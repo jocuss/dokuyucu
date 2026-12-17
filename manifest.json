@@ -1,0 +1,20 @@
+{
+  "name": "DOKUYUCU — Kişisel Yaşam ve İş Merkezi",
+  "short_name": "DOKUYUCU",
+  "description": "Günlük yaşam, notlar, şifreli parola kasası, bütçe, projeler ve raporlama için çevrimdışı kişisel yönetim merkezi.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
